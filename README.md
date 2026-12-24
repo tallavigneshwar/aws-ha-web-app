@@ -77,3 +77,12 @@ The Auto Scaling group launched both instances itself to reach the desired capac
 - Add HTTPS with an ACM certificate.
 - Use a NAT Gateway in each Availability Zone.
 - Create the infrastructure with Terraform or CloudFormation.
+
+
+## Author
+
+**Vigneshwar** Talla – https://github.com/tallavigneshwar
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
